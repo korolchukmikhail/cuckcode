@@ -1,0 +1,2 @@
+# cuckcode
+CuckCode Programming Language
